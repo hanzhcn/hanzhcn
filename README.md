@@ -1,14 +1,14 @@
 <div align="center">
 
-# 老韩AI · 寒武纪AI
+# 老韩AI
 
 **Building AI-powered content creation tools for creators**
 
 AI 内容创作者 · Agent Skills 作者 · 把内容生产做成可复用的工作流
 
 [![GitHub followers](https://img.shields.io/github/followers/hanzhcn?style=flat-square&label=Followers&color=0e7490)](https://github.com/hanzhcn?tab=followers)
-[![Douyin](https://img.shields.io/badge/抖音-寒武纪AI-black?style=flat-square&logo=tiktok&logoColor=white)](https://www.douyin.com/user/MS4wLjABAAAAH5yUDz1lRwM158jy-QNImv77MnxI7fcCyJDfciEdkvM)
-[![Bilibili](https://img.shields.io/badge/B站-寒武纪AI-00A1D6?style=flat-square&logo=bilibili&logoColor=white)](https://space.bilibili.com/3546393739478)
+[![Douyin](https://img.shields.io/badge/抖音-老韩AI-black?style=flat-square&logo=tiktok&logoColor=white)](https://www.douyin.com/user/MS4wLjABAAAAH5yUDz1lRwM158jy-QNImv77MnxI7fcCyJDfciEdkvM)
+[![Bilibili](https://img.shields.io/badge/B站-老韩AI-00A1D6?style=flat-square&logo=bilibili&logoColor=white)](https://space.bilibili.com/3546393739478)
 
 </div>
 
@@ -87,8 +87,8 @@ cd laohan-skillsdoctor && npm install && npm run dev
 
 | 平台 | 账号 |
 |------|------|
-| 抖音 | [寒武纪AI](https://www.douyin.com/user/MS4wLjABAAAAH5yUDz1lRwM158jy-QNImv77MnxI7fcCyJDfciEdkvM) |
-| B站 | [寒武纪AI](https://space.bilibili.com/3546393739478) |
+| 抖音 | [老韩AI](https://www.douyin.com/user/MS4wLjABAAAAH5yUDz1lRwM158jy-QNImv77MnxI7fcCyJDfciEdkvM) |
+| B站 | [老韩AI](https://space.bilibili.com/3546393739478) |
 | GitHub | [@hanzhcn](https://github.com/hanzhcn) |
 
 ---
