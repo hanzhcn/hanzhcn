@@ -20,7 +20,7 @@ AI 内容创作者 · Agent Skills 作者 · 把内容生产做成可复用的�
 
 <div align="center">
 
-`选题` → `脚本` → `合规` → `评分` → `封面` → `分镜` → `录制` → `分发`
+`选题` → `脚本` → `合规` → `校准` → `封面` → `分镜` → `录制` → `成片`
 
 </div>
 
@@ -28,7 +28,7 @@ AI 内容创作者 · Agent Skills 作者 · 把内容生产做成可复用的�
 
 ### [laohan-skills](https://github.com/hanzhcn/laohan-skills)
 
-**Agent 超级技能包** — 22 个技能覆盖内容创作全流程，外加 30+ 平台内容获取与开发者工具。支持 Claude Code、Codex、OpenClaw。
+**Agent 超级技能包** — 22 个技能覆盖内容创作全流程、30+ 平台内容获取与开发者工具。支持 Claude Code、Codex、OpenClaw。
 
 [![Stars](https://img.shields.io/github/stars/hanzhcn/laohan-skills?style=flat-square&label=stars&color=f59e0b)](https://github.com/hanzhcn/laohan-skills/stargazers)
 [![Skills](https://img.shields.io/badge/skills-22-2563eb?style=flat-square)](https://github.com/hanzhcn/laohan-skills)
